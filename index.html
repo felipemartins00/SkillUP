@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillUP - Desenvolva Soft Skills</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Layout geral */
+    body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #f9fafb; margin: 0; color: #333; }
+    a { text-decoration: none; }
+
+    /* Navbar */
+    header { background: #fff; display: flex; justify-content: space-between; align-items: center; padding: 1rem 2rem; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 6px rgba(0,0,0,0.08); }
+    header h1 { font-size: 1.5rem; color: #2563eb; }
+    nav a { margin: 0 1rem; color: #444; font-weight: 500; }
+    nav a:hover { color: #2563eb; }
+    .nav-actions button { margin-left: 0.5rem; }
+
+    /* Botões */
+    .btn { background: #2563eb; border: none; color: white; padding: 0.6rem 1.2rem; border-radius: 8px; cursor: pointer; transition: 0.3s; font-weight: 600; }
+    .btn:hover { background: #1d4ed8; }
+    .btn-outline { background: transparent; border: 2px solid #2563eb; color: #2563eb; }
+    .btn-outline:hover { background: #2563eb; color: white; }
+
+    /* Seções */
+    section { padding: 5rem 2rem; max-width: 1200px; margin: auto; }
+    h2 { font-size: 2rem; margin-bottom: 1rem; color: #111827; }
+    p { color: #555; }
+
+    /* Hero */
+    .hero { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); align-items: center; gap: 2rem; }
+    .hero-text h2 { font-size: 2.5rem; margin-bottom: 1rem; }
+    .hero-text p { margin-bottom: 1.5rem; font-size: 1.1rem; }
+    .hero-actions button { margin-right: 1rem; }
+    .hero-card { background: white; padding: 2rem; border-radius: 12px; box-shadow: 0 8px 16px rgba(0,0,0,0.05); }
+
+    /* Cards */
+    .card { background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 4px 8px rgba(0,0,0,0.05); margin-bottom: 1rem; transition: transform 0.2s; }
+    .card:hover { transform: translateY(-5px); }
+
+    /* Planos */
+    .plans { text-align: center; }
+    .plan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; margin-top: 2rem; }
+    .plan { padding: 2rem; border: 2px solid #e5e7eb; border-radius: 12px; background: white; }
+    .plan.highlight { border-color: #2563eb; box-shadow: 0 0 20px rgba(37,99,235,0.1); }
+    .price { font-size: 1.5rem; margin: 1rem 0; color: #2563eb; }
+
+    /* FAQ */
+    details { background: white; padding: 1rem 1.5rem; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 1rem; cursor: pointer; }
+    summary { font-weight: 600; color: #2563eb; }
+
+    /* Footer */
+    footer { background: #111827; color: #9ca3af; padding: 3rem 2rem; }
+    footer .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-bottom: 2rem; }
+    footer h4 { color: white; margin-bottom: 0.8rem; }
+    footer a { color: #9ca3af; }
+    footer a:hover { color: white; }
+    .footer-bottom { text-align: center; border-top: 1px solid #374151; padding-top: 1rem; margin-top: 1rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <h1>SkillUP</h1>
+    <nav>
+      <a href="#features">Recursos</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#planos">Planos</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn-outline">Entrar</button>
+      <button class="btn">Começar grátis</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Desenvolva Soft Skills que abrem portas.</h2>
+      <p>O SkillForge combina ciência comportamental, IA e prática guiada para acelerar sua evolução em comunicação, liderança, produtividade e inteligência emocional.</p>
+      <div class="hero-actions">
+        <button class="btn">▶ Ver demo</button>
+        <button class="btn-outline">📱 Baixar app</button>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>Seu coach de Soft Skills</h3>
+      <p>Rotinas curtas, feedbacks objetivos e evolução contínua.</p>
+      <ul>
+        <li>🧠 Comunicação eficaz</li>
+        <li>👥 Liderança e colaboração</li>
+        <li>🎯 Produtividade e foco</li>
+        <li>🛡 Inteligência emocional</li>
+      </ul>
+      <button class="btn">Criar minha trilha →</button>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="features">
+    <h2>Aprendizado prático que gera resultado</h2>
+    <p>Cada minuto no app foi desenhado para acelerar a aplicação no mundo real.</p>
+    <div class="card">
+      <h3>Trilhas sugeridas</h3>
+      <ul>
+        <li>💬 Apresentações impactantes</li>
+        <li>🎯 Gestão de tempo</li>
+        <li>👥 Feedback e conflitos</li>
+        <li>⭐ Branding pessoal</li>
+      </ul>
+      <button class="btn-outline">Ver todas as trilhas</button>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section id="como-funciona">
+    <h2>Como funciona</h2>
+    <div class="hero">
+      <div class="card"><h3>Passo 1</h3><p>Defina seu objetivo e o app cria a trilha para você.</p></div>
+      <div class="card"><h3>Passo 2</h3><p>Pratique todo dia (5–10 min) com aulas rápidas e exercícios práticos.</p></div>
+      <div class="card"><h3>Passo 3</h3><p>Receba feedback, acompanhe métricas e conquiste certificados.</p></div>
+    </div>
+  </section>
+
+  <!-- Planos -->
+  <section id="planos" class="plans">
+    <h2>Planos flexíveis</h2>
+    <div class="plan-grid">
+      <div class="plan"><h3>Starter</h3><p class="price">R$ 29/mês</p><ul><li>✔ Trilhas básicas</li><li>✔ Feedback automatizado</li><li>✔ Relatórios mensais</li></ul><button class="btn">Começar</button></div>
+      <div class="plan highlight"><h3>Pro</h3><p class="price">R$ 69/mês</p><ul><li>✔ Todas as trilhas</li><li>✔ Planos personalizados</li><li>✔ Mentorias em grupo</li></ul><button class="btn">Assinar Pro</button></div>
+      <div class="plan"><h3>Empresas</h3><p class="price">Sob consulta</p><ul><li>✔ Integração com LMS</li><li>✔ Painel de RH</li><li>✔ Suporte dedicado</li></ul><button class="btn">Contato</button></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como funcionam as trilhas?</summary><p>Você escolhe um objetivo e o app monta uma trilha personalizada.</p></details>
+    <details><summary>O feedback é personalizado?</summary><p>Sim, com IA e apoio de mentores humanos.</p></details>
+    <details><summary>Vocês oferecem certificados?</summary><p>Sim, certificados verificáveis a cada trilha concluída.</p></details>
+    <details><summary>Posso testar grátis?</summary><p>Sim, 7 dias grátis no plano Pro.</p></details>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div><h4>SkillForge</h4><p>App para acelerar sua evolução em habilidades humanas.</p></div>
+      <div><h4>Empresa</h4><a href="#">Sobre</a><br><a href="#">Carreiras</a><br><a href="#">Imprensa</a></div>
+      <div><h4>Contato</h4><p>📧 contato@skillforge.app</p><a href="#">LinkedIn</a><br><a href="#">Instagram</a></div>
+    </div>
+    <div class="footer-bottom">© 2025 SkillForge. Todos os direitos reservados.</div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
